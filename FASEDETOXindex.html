@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fase Detox | Oficial</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #4CAF50; /* Verde Salud */
+            --secondary-color: #1b5e20; /* Verde Oscuro */
+            --accent-color: #ff6f00; /* Naranja para el botón */
+            --text-dark: #333;
+            --light-bg: #f4fbf4;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: #ffffff;
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        header {
+            background: white;
+            padding: 15px 20px;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        /* Hero Section */
+        .hero {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            padding: 60px 20px;
+            max-width: 1200px;
+            margin: auto;
+            gap: 40px;
+        }
+
+        .hero-text {
+            flex: 1;
+            min-width: 320px;
+        }
+
+        .hero-text h1 {
+            font-size: 3rem;
+            line-height: 1.2;
+            color: var(--secondary-color);
+            margin-bottom: 20px;
+        }
+
+        .hero-text p {
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+            color: #555;
+        }
+
+        .hero-image {
+            flex: 1;
+            min-width: 320px;
+            text-align: center;
+        }
+
+        .hero-image img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 20px;
+            /* Sombra elegante para resaltar el producto */
+            filter: drop-shadow(0 10px 15px rgba(0,0,0,0.1));
+        }
+
+        /* Beneficios */
+        .benefits {
+            background: var(--light-bg);
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .benefits h2 { margin-bottom: 50px; font-size: 2.2rem; color: var(--secondary-color); }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .benefit-card {
+            padding: 40px 30px;
+            border-radius: 15px;
+            background: white;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            transition: 0.3s;
+        }
+
+        .benefit-card:hover { transform: translateY(-5px); }
+
+        .benefit-card .icon { font-size: 2.5rem; margin-bottom: 15px; display: block; }
+
+        /* Testimonios */
+        .testimonials {
+            padding: 80px 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .testimonials h2 { text-align: center; margin-bottom: 50px; color: var(--secondary-color); }
+
+        .testimonial-item {
+            background: #fff;
+            padding: 30px;
+            margin-bottom: 25px;
+            border-radius: 15px;
+            border: 1px solid #eee;
+            position: relative;
+        }
+
+        .stars { color: #ffc107; margin-bottom: 10px; }
+
+        /* Botón de Acción */
+        .cta-button {
+            display: inline-block;
+            background: var(--accent-color);
+            color: white;
+            padding: 18px 40px;
+            text-decoration: none;
+            font-weight: 700;
+            border-radius: 8px;
+            font-size: 1.2rem;
+            border: none;
+            cursor: pointer;
+            transition: 0.3s;
+            box-shadow: 0 4px 15px rgba(255, 111, 0, 0.3);
+        }
+
+        .cta-button:hover {
+            background: #e65100;
+            transform: scale(1.05);
+        }
+
+        footer {
+            background: #1a1a1a;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            margin-top: 50px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero-text h1 { font-size: 2.2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <strong style="color: var(--primary-color); font-size: 1.5rem;">FASE GLOBAL</strong>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Libera tu cuerpo con <span style="color: var(--primary-color);">Fase Detox</span></h1>
+            <p>La fórmula natural más completa para limpiar tu organismo, mejorar la digestión y recuperar la vitalidad que has perdido.</p>
+            <button class="cta-button" onclick="actionButton()">¡ORDENAR AHORA!</button>
+        </div>
+        <div class="hero-image">
+            <img src="https://faseglobal.com/images/products/448X4481697001866_71165995fefb793a48f0.jpg" alt="Fase Detox Suplemento">
+        </div>
+    </section>
+
+    <section class="benefits">
+        <h2>Beneficios de Fase Detox</h2>
+        <div class="benefits-grid">
+            <div class="benefit-card">
+                <span class="icon">🌱</span>
+                <h3>Desintoxicación Real</h3>
+                <p>Limpia el hígado y colon de forma suave y segura.</p>
+            </div>
+            <div class="benefit-card">
+                <span class="icon">✨</span>
+                <h3>Adiós Inflamación</h3>
+                <p>Reduce la hinchazón abdominal desde las primeras tomas.</p>
+            </div>
+            <div class="benefit-card">
+                <span class="icon">🔋</span>
+                <h3>Energía Natural</h3>
+                <p>Al limpiar tu cuerpo, procesas mejor los nutrientes y te sientes más activo.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials">
+        <h2>Lo que dicen nuestros clientes</h2>
+        <div id="container-testimonios">
+            </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Fase Detox - Producto Original de Fase Global</p>
+    </footer>
+
+    <script>
+        // Datos de Testimonios
+        const listaTestimonios = [
+            {
+                user: " eddy ramos.",
+                comentario: "Excelente producto. Me ayudó mucho con mi estreñimiento y me siento menos pesada.",
+                estrellas: "⭐⭐⭐⭐⭐"
+            },
+            {
+                user: "ignacia V.",
+                comentario: "Lo tomo cada mañana y mi digestión ha mejorado un 100%. Recomendado para quienes sufren de colon irritable.",
+                estrellas: "⭐⭐⭐⭐⭐"
+            }
+        ];
+
+        function mostrarTestimonios() {
+            const html = listaTestimonios.map(t => `
+                <div class="testimonial-item">
+                    <div class="stars">${t.estrellas}</div>
+                    <p>"${t.comentario}"</p>
+                    <small><strong>- ${t.user}</strong></small>
+                </div>
+            `).join('');
+            document.getElementById('container-testimonios').innerHTML = html;
+        }
+
+        function actionButton() {
+            // Aquí puedes poner tu link de WhatsApp o Checkout
+            window.location.href = "https://wa.me/949115439"; 
+        }
+
+        window.onload = mostrarTestimonios;
+    </script>
+
+</body>
+</html>
